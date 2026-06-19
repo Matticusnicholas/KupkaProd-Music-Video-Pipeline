@@ -1,0 +1,8 @@
+# KupkaProd Music Video Pipeline — base dependencies (no PyTorch, cross-device)
+# Installed automatically by start.bat via uv. Tkinter ships with Python.
+numpy
+requests
+librosa
+soundfile
+# Auto lyric transcription — CTranslate2 backend, no PyTorch, CPU or GPU.
+faster-whisper

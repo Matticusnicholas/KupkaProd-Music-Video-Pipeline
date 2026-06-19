@@ -1,0 +1,6 @@
+# Optional: film-school RAG (cinematography context injected into prompts).
+# Pulls sentence-transformers (PyTorch) + chromadb — large. The app runs fine
+# without these; retrieve_film_context() just returns empty context.
+#   uv pip install -r requirements-optional.txt
+chromadb
+sentence-transformers

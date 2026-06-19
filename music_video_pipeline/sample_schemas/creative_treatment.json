@@ -1,0 +1,48 @@
+{
+  "_comment": "Sample output from creative_director.generate_treatment()",
+  "treatment_name": "Neon Rain Solitude",
+  "treatment_type": "dark_cinematic_realism",
+  "visual_style": "High contrast noir cinematography with saturated neon accents against dark urban environments. Film grain, shallow depth of field, slow deliberate camera movement.",
+  "color_palette": ["deep navy blue", "neon pink", "cold white", "warm amber"],
+  "pacing_philosophy": "Cuts sync to the kick drum in choruses. Verses hold longer takes. Bridge drops to near-static shots. Intro builds from black. Outro dissolves to darkness.",
+  "motifs": [
+    "neon reflections on wet surfaces",
+    "silhouette against bright light sources",
+    "rain as visual texture",
+    "mirrors and glass reflections",
+    "isolated figure in vast space"
+  ],
+  "subject_suggestions": [
+    "single protagonist moving through urban night",
+    "environmental details as emotional proxies",
+    "abstract light patterns during instrumental breaks"
+  ],
+  "narrative_vs_symbolic_balance": "80% symbolic / atmospheric, 20% loose narrative thread of a night journey",
+  "camera_style": "predominantly slow tracking and steady medium shots, with sudden close-ups at chorus peaks",
+  "shot_aggression": "moderate",
+  "transition_intensity": "moderate",
+  "visual_evolution": "Starts dark and minimal in the intro. Verses introduce colour gradually. First chorus explodes with neon saturation. Bridge strips back to near-monochrome. Final chorus is full sensory overload. Outro fades to single light source.",
+  "mood_arc": "isolation → searching → intensity → reflection → acceptance → release",
+  "key_visual_moments": [
+    {"time_hint": "first chorus", "visual": "neon signs fully illuminate the rain, subject turns to face camera"},
+    {"time_hint": "bridge", "visual": "single candle or small light in vast dark space"},
+    {"time_hint": "final chorus", "visual": "all neon colours merge into white light wash"},
+    {"time_hint": "outro", "visual": "subject walks away into fog, single streetlamp remains"}
+  ],
+  "references": [
+    "Blade Runner 2049 colour work",
+    "Wong Kar-wai In the Mood for Love rain scenes",
+    "The Weeknd Blinding Lights video neon aesthetic",
+    "Nicolas Winding Refn Drive colour grading"
+  ],
+  "do_not": [
+    "generic club scenes",
+    "literal lip-sync performance",
+    "jump cuts without musical motivation",
+    "bright daylight scenes",
+    "comedic or ironic tone"
+  ],
+  "mode": "blank",
+  "candidates_considered": 3,
+  "all_candidates": []
+}

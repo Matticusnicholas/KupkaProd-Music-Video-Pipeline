@@ -1,0 +1,78 @@
+{
+  "_comment": "Sample output from audio_analyzer.analyze()",
+  "song_file": "input/song.wav",
+  "duration_seconds": 234.5,
+  "sample_rate": 22050,
+  "bpm": 128.0,
+  "beat_count": 498,
+  "beat_times": [0.464, 0.929, 1.394, 1.858, "..."],
+  "tempo_stability": 0.94,
+  "energy_curve": [
+    {"time": 0.0, "value": 0.12},
+    {"time": 1.0, "value": 0.18},
+    {"time": 2.0, "value": 0.25},
+    {"time": 3.0, "value": 0.45}
+  ],
+  "rms_curve": [
+    {"time": 0.0, "value": 0.08},
+    {"time": 1.0, "value": 0.15}
+  ],
+  "brightness_curve": [
+    {"time": 0.0, "value": 0.35},
+    {"time": 1.0, "value": 0.40}
+  ],
+  "dynamic_peaks": [
+    {"time": 45.0, "energy": 0.92},
+    {"time": 112.0, "energy": 0.88}
+  ],
+  "quiet_sections": [
+    {"start": 0.0, "end": 8.0, "duration": 8.0},
+    {"start": 180.0, "end": 195.0, "duration": 15.0}
+  ],
+  "intensity_changes": [
+    {"time": 32.0, "direction": "up", "magnitude": 0.45},
+    {"time": 180.0, "direction": "down", "magnitude": 0.38}
+  ],
+  "sections": [
+    {
+      "section_index": 0,
+      "label": "intro",
+      "start": 0.0,
+      "end": 16.0,
+      "duration": 16.0,
+      "avg_energy": 0.18,
+      "beat_count": 34
+    },
+    {
+      "section_index": 1,
+      "label": "verse",
+      "start": 16.0,
+      "end": 48.0,
+      "duration": 32.0,
+      "avg_energy": 0.45,
+      "beat_count": 68
+    },
+    {
+      "section_index": 2,
+      "label": "chorus",
+      "start": 48.0,
+      "end": 80.0,
+      "duration": 32.0,
+      "avg_energy": 0.78,
+      "beat_count": 68
+    }
+  ],
+  "section_cut_rates": [
+    {
+      "section_label": "intro",
+      "start": 0.0,
+      "end": 16.0,
+      "cut_rate": "slow",
+      "suggested_cuts_per_second": 0.27,
+      "shot_energy": "building",
+      "visual_density": "sparse",
+      "motion_intensity": "low"
+    }
+  ],
+  "mood_descriptors": ["energetic", "driving", "bright", "steady"]
+}

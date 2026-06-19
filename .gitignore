@@ -1,0 +1,18 @@
+# Virtual env + bootstrapped tooling (recreated by start.bat)
+.venv/
+tools/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Per-project output (large media)
+music_video_pipeline/output/
+
+# Local secrets / machine-specific overrides — never commit a real API key.
+# user_settings.json ships with blank credentials; if you store a key in it,
+# untrack it locally:  git rm --cached music_video_pipeline/user_settings.json
+.env
+
+# Film RAG vector store (rebuilds from film_school.md)
+music_video_pipeline/film_knowledge/chroma_db/

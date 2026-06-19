@@ -1,0 +1,33 @@
+{
+  "_comment": "Sample ia2v handoff manifest for a single scene",
+  "scene_id": "scene_003",
+  "scene_number": 3,
+  "start_time": 18.0,
+  "duration": 7.5,
+  "end_time": 25.5,
+  "image_path": "scenes/scene_003/selected_images/candidate_02.png",
+  "image_absolute": "/path/to/project/scenes/scene_003/selected_images/candidate_02.png",
+  "prompt_text": "A solitary figure in a dark coat walks slowly through a rain-slicked urban street at night...",
+  "prompt_structured": {
+    "subject": "solitary figure in dark coat",
+    "action": "walking slowly through rain-slicked street",
+    "camera": "slow tracking shot following subject from behind",
+    "framing": "medium wide",
+    "tone": "melancholic determination",
+    "environment": "urban street at night, rain, neon storefronts",
+    "motion_intensity": "slow",
+    "transition_hint": "dissolve"
+  },
+  "motion_intensity": "slow",
+  "camera_notes": "slow tracking shot following subject from behind",
+  "transition_hint": "dissolve",
+  "audio_path": "input/song.wav",
+  "audio_start_time": 18.0,
+  "audio_duration": 7.5,
+  "output_path": "scenes/scene_003/scene_003_clip.mp4",
+  "output_absolute": "/path/to/project/scenes/scene_003/scene_003_clip.mp4",
+  "seed": 2847561903,
+  "frame_count": 185,
+  "width": 1024,
+  "height": 576
+}

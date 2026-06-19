@@ -1,0 +1,30 @@
+{
+  "_comment": "Sample assembly manifest showing the final timeline layout",
+  "total_clips": 18,
+  "total_duration": 234.5,
+  "master_audio": "/path/to/project/input/song.wav",
+  "audio_handling": "all_clip_audio_stripped_master_track_only",
+  "clips": [
+    {
+      "scene_id": "scene_001",
+      "clip_path": "/path/to/project/scenes/scene_001/scene_001_clip.mp4",
+      "timeline_start": 0.0,
+      "target_duration": 8.0,
+      "section": "intro"
+    },
+    {
+      "scene_id": "scene_002",
+      "clip_path": "/path/to/project/scenes/scene_002/scene_002_clip.mp4",
+      "timeline_start": 8.0,
+      "target_duration": 8.0,
+      "section": "intro"
+    },
+    {
+      "scene_id": "scene_003",
+      "clip_path": "/path/to/project/scenes/scene_003/scene_003_clip.mp4",
+      "timeline_start": 16.0,
+      "target_duration": 7.5,
+      "section": "verse"
+    }
+  ]
+}
